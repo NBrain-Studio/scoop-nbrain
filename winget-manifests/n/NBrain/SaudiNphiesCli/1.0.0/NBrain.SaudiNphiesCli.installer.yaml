@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+PackageIdentifier: NBrain.SaudiNphiesCli
+PackageVersion: 1.0.0
+InstallerType: portable
+Commands:
+- nbrain-saudi-nphies
+ReleaseDate: 2026-12-06
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/NBrain-Studio/nbrain-saudi-nphies-fhir/releases/download/v1.0.0/nbrain-saudi-nphies.exe
+  InstallerSha256: BBE8486714EB3A1B9DE754D87454E26645F37ACD2C0FA61CAB78832D65EB0FF7
+ManifestType: installer
+ManifestVersion: 1.6.0

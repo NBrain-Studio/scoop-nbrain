@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+PackageIdentifier: NBrain.EgyptEtaCli
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: NBrain
+PublisherUrl: https://nbra.in
+PublisherSupportUrl: https://nadeembadr.com/about/
+Author: Eng. Nadeem Mohamed Badr El-Din
+PackageName: NBrain Egypt ETA CLI
+PackageUrl: https://nbra.in/tools/egypt-eta-einvoice
+License: MIT
+LicenseUrl: https://github.com/NBrain-Studio/nbrain-egypt-eta/blob/main/LICENSE
+ShortDescription: Zero-dependency Egyptian Tax Authority (ETA) RIN & Decimal VAT/WHT CLI by NBrain
+Moniker: nbrain-egypt-eta
+Tags:
+- nbrain
+- einvoicing
+- compliance
+- cli
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
